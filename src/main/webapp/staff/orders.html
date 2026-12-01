@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Incoming Orders | CanteenEase Staff</title>
+    <link rel="stylesheet" href="../assets/css/styles.css">
+    <link rel="stylesheet" href="../assets/css/staff.css">
+</head>
+<body>
+    <div class="staff-shell">
+        <div id="staff-sidebar-mount"></div>
+
+        <main class="staff-main">
+            <div class="staff-topbar">
+                <div>
+                    <h1>Incoming & Active Orders</h1>
+                    <p class="section-subtitle">Pending orders are sorted oldest-first so kitchen staff process in queue order.</p>
+                </div>
+                <button type="button" id="refresh-orders-btn" class="btn btn-secondary btn-sm">Refresh Orders</button>
+            </div>
+
+            <div id="order-filter-pills" class="category-strip">
+                <button type="button" class="category-pill active" data-status="">All Orders</button>
+                <button type="button" class="category-pill" data-status="RECEIVED">Received</button>
+                <button type="button" class="category-pill" data-status="PREPARING">Preparing</button>
+                <button type="button" class="category-pill" data-status="READY">Ready</button>
+                <button type="button" class="category-pill" data-status="COLLECTED">Collected</button>
+                <button type="button" class="category-pill" data-status="CANCELLED">Cancelled</button>
+            </div>
+
+            <div class="card">
+                <div id="staff-orders-table">
+                    <div class="loading-state">Loading orders...</div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <div id="staff-order-modal" class="modal-backdrop">
+        <div class="modal-box">
+            <div class="modal-header">
+                <h2 style="font-size: 1.15rem;">Order Details</h2>
+                <button type="button" id="close-staff-order-modal" class="btn btn-secondary btn-sm">Close</button>
+            </div>
+            <div id="staff-order-modal-body"></div>
+        </div>
+    </div>
+
+    <script src="../assets/js/common.js"></script>
+    <script src="../assets/js/staff.js"></script>
+    <script>document.addEventListener('DOMContentLoaded', StaffApp.initOrders);</script>
+</body>
+</html>

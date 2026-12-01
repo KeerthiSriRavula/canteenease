@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Orders | CanteenEase</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+    <div id="navbar-mount"></div>
+
+    <main class="container">
+        <div class="section-header">
+            <div>
+                <h1 class="section-title">My Orders</h1>
+                <p class="section-subtitle">Track active pre-orders or review your previous canteen bills.</p>
+            </div>
+            <a href="menu.html" class="btn btn-primary btn-sm">Place New Order</a>
+        </div>
+
+        <div id="my-orders-content">
+            <div class="loading-state">Loading your order history...</div>
+        </div>
+    </main>
+
+    <div id="order-detail-modal" class="modal-backdrop">
+        <div class="modal-box">
+            <div class="modal-header">
+                <h2 style="font-size: 1.15rem;">Order Details</h2>
+                <button type="button" id="close-detail-modal" class="btn btn-secondary btn-sm">Close</button>
+            </div>
+            <div id="order-detail-body"></div>
+        </div>
+    </div>
+
+    <footer class="site-footer">
+        <div class="container">CanteenEase &bull; College Canteen Pre-order System</div>
+    </footer>
+
+    <script src="assets/js/common.js"></script>
+    <script src="assets/js/my-orders.js"></script>
+</body>
+</html>

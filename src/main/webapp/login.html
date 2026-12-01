@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | CanteenEase</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+    <div id="navbar-mount"></div>
+
+    <main class="container">
+        <div class="auth-wrapper">
+            <div class="card">
+                <h1 style="font-size: 1.5rem; margin-bottom: 6px;">Sign in to CanteenEase</h1>
+                <p class="section-subtitle" style="margin-bottom: 20px;">
+                    Students and authorized canteen staff can sign in below.
+                </p>
+
+                <div id="auth-alert" class="alert" style="display: none;"></div>
+
+                <form id="login-form">
+                    <div class="form-group">
+                        <label for="email">College Email Address</label>
+                        <input type="email" id="email" class="form-control" required
+                               placeholder="student@college.edu">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" class="form-control" required
+                               placeholder="Enter your password">
+                    </div>
+
+                    <button type="submit" id="login-submit-btn" class="btn btn-primary" style="width: 100%;">
+                        Sign In
+                    </button>
+                </form>
+
+                <p style="text-align: center; margin-top: 18px; font-size: 0.92rem; color: var(--text-secondary);">
+                    New student? <a href="register.html">Create a student account</a>
+                </p>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">CanteenEase &bull; College Canteen Pre-order System</div>
+    </footer>
+
+    <script src="assets/js/common.js"></script>
+    <script src="assets/js/auth.js"></script>
+</body>
+</html>

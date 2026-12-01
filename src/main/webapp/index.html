@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CanteenEase | College Canteen Pre-order & Pickup Queue</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+    <div id="navbar-mount"></div>
+
+    <main class="container">
+        <section class="hero">
+            <div>
+                <span class="hero-tag">Campus Food Pre-Ordering</span>
+                <h1>Skip the canteen queue. Pre-order fresh meals between classes.</h1>
+                <p>
+                    Browse today's live canteen menu, place your order in seconds, get a unique pickup token,
+                    and collect your food as soon as it is marked ready.
+                </p>
+                <div class="hero-actions">
+                    <a href="menu.html" class="btn btn-primary btn-lg">View Menu</a>
+                    <a href="my-orders.html" class="btn btn-secondary btn-lg">Track My Orders</a>
+                </div>
+            </div>
+
+            <div class="hours-card">
+                <h3>Canteen Operating Hours</h3>
+                <div class="hours-row">
+                    <span>Breakfast Counter</span>
+                    <strong>8:00 AM – 11:00 AM</strong>
+                </div>
+                <div class="hours-row">
+                    <span>Lunch & Thalis</span>
+                    <strong>12:00 PM – 3:00 PM</strong>
+                </div>
+                <div class="hours-row">
+                    <span>Snacks & Beverages</span>
+                    <strong>8:00 AM – 6:00 PM</strong>
+                </div>
+                <div class="hours-row">
+                    <span>Days Open</span>
+                    <strong>Monday – Saturday</strong>
+                </div>
+                <div class="hours-row">
+                    <span>Payment Mode</span>
+                    <strong>Pay at Counter</strong>
+                </div>
+            </div>
+        </section>
+
+        <section style="margin-bottom: 36px;">
+            <div class="section-header">
+                <div>
+                    <h2 class="section-title">Explore Food Categories</h2>
+                    <p class="section-subtitle">Select a category to jump straight to your favorites.</p>
+                </div>
+                <a href="menu.html" class="btn btn-secondary btn-sm">See Full Menu</a>
+            </div>
+            <div id="home-categories" class="category-strip">
+                <div class="loading-state" style="width: 100%;">Loading categories...</div>
+            </div>
+        </section>
+
+        <section>
+            <div class="section-header">
+                <div>
+                    <h2 class="section-title">Popular Campus Favorites</h2>
+                    <p class="section-subtitle">Freshly prepared and available right now.</p>
+                </div>
+                <a href="menu.html" class="btn btn-primary btn-sm">Browse All Items</a>
+            </div>
+            <div id="home-popular-grid" class="food-grid">
+                <div class="loading-state" style="grid-column: 1 / -1;">Loading popular items...</div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            CanteenEase &bull; College Canteen Pre-order and Pickup Queue Management System
+        </div>
+    </footer>
+
+    <script src="assets/js/common.js"></script>
+    <script src="assets/js/home.js"></script>
+</body>
+</html>

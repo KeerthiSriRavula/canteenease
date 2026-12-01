@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu Management | CanteenEase Staff</title>
+    <link rel="stylesheet" href="../assets/css/styles.css">
+    <link rel="stylesheet" href="../assets/css/staff.css">
+</head>
+<body>
+    <div class="staff-shell">
+        <div id="staff-sidebar-mount"></div>
+
+        <main class="staff-main">
+            <div class="staff-topbar">
+                <div>
+                    <h1>Menu & Category Management</h1>
+                    <p class="section-subtitle">Add, edit, price, and toggle availability of canteen food items.</p>
+                </div>
+                <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+                    <button type="button" id="open-add-category-btn" class="btn btn-secondary btn-sm">Add Category</button>
+                    <button type="button" id="open-add-food-btn" class="btn btn-primary btn-sm">Add Food Item</button>
+                </div>
+            </div>
+
+            <div class="card" style="margin-bottom: 24px;">
+                <h2 style="font-size: 1.15rem; margin-bottom: 14px;">All Food Items</h2>
+                <div id="staff-menu-table">
+                    <div class="loading-state">Loading menu items...</div>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2 style="font-size: 1.15rem; margin-bottom: 14px;">Food Categories</h2>
+                <div id="staff-categories-table">
+                    <div class="loading-state">Loading categories...</div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Add/Edit Food Item Modal -->
+    <div id="food-modal" class="modal-backdrop">
+        <div class="modal-box">
+            <div class="modal-header">
+                <h2 id="food-modal-title" style="font-size: 1.15rem;">Add Food Item</h2>
+                <button type="button" id="close-food-modal" class="btn btn-secondary btn-sm">Close</button>
+            </div>
+            <form id="food-form">
+                <input type="hidden" id="food-id">
+                <div class="form-group">
+                    <label for="food-name">Food Name *</label>
+                    <input type="text" id="food-name" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label for="food-desc">Description</label>
+                    <textarea id="food-desc" class="form-control" rows="2"></textarea>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="food-category-id">Category *</label>
+                        <select id="food-category-id" class="form-control" required></select>
+                    </div>
+                    <div class="form-group">
+                        <label for="food-price">Price (&#8377;) *</label>
+                        <input type="number" id="food-price" class="form-control" step="0.01" min="1" required>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="food-image">Image Path</label>
+                        <input type="text" id="food-image" class="form-control" list="food-image-presets"
+                               value="assets/images/default-food.svg">
+                        <datalist id="food-image-presets">
+                            <option value="assets/images/default-food.svg">
+                            <option value="assets/images/masala-dosa.svg">
+                            <option value="assets/images/idli-sambar.svg">
+                            <option value="assets/images/poha.svg">
+                            <option value="assets/images/veg-thali.svg">
+                            <option value="assets/images/rajma-chawal.svg">
+                            <option value="assets/images/paneer-pulao.svg">
+                            <option value="assets/images/samosa.svg">
+                            <option value="assets/images/vada-pav.svg">
+                            <option value="assets/images/paneer-puff.svg">
+                            <option value="assets/images/masala-chai.svg">
+                            <option value="assets/images/cold-coffee.svg">
+                            <option value="assets/images/mango-lassi.svg">
+                            <option value="assets/images/veg-burger.svg">
+                            <option value="assets/images/hakka-noodles.svg">
+                            <option value="assets/images/grilled-sandwich.svg">
+                        </datalist>
+                    </div>
+                    <div class="form-group">
+                        <label for="food-availability">Availability *</label>
+                        <select id="food-availability" class="form-control" required>
+                            <option value="AVAILABLE">AVAILABLE</option>
+                            <option value="UNAVAILABLE">UNAVAILABLE</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-group" style="display: flex; align-items: center; gap: 8px;">
+                    <input type="checkbox" id="food-popular" style="width: 16px; height: 16px;">
+                    <label for="food-popular" style="margin: 0; font-weight: 500;">Mark as Popular Item on Homepage</label>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%;">Save Food Item</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Add/Edit Category Modal -->
+    <div id="category-modal" class="modal-backdrop">
+        <div class="modal-box">
+            <div class="modal-header">
+                <h2 id="category-modal-title" style="font-size: 1.15rem;">Add Category</h2>
+                <button type="button" id="close-category-modal" class="btn btn-secondary btn-sm">Close</button>
+            </div>
+            <form id="category-form">
+                <input type="hidden" id="category-id">
+                <div class="form-group">
+                    <label for="category-name">Category Name *</label>
+                    <input type="text" id="category-name" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label for="category-desc">Description</label>
+                    <textarea id="category-desc" class="form-control" rows="2"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%;">Save Category</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="../assets/js/common.js"></script>
+    <script src="../assets/js/staff.js"></script>
+    <script>document.addEventListener('DOMContentLoaded', StaffApp.initMenuManagement);</script>
+</body>
+</html>

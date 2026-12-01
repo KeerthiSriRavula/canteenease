@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration | CanteenEase</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+    <div id="navbar-mount"></div>
+
+    <main class="container">
+        <div class="auth-wrapper" style="max-width: 520px;">
+            <div class="card">
+                <h1 style="font-size: 1.5rem; margin-bottom: 6px;">Student Registration</h1>
+                <p class="section-subtitle" style="margin-bottom: 20px;">
+                    Register with your campus email to start pre-ordering meals.
+                </p>
+
+                <div id="auth-alert" class="alert" style="display: none;"></div>
+
+                <form id="register-form">
+                    <div class="form-group">
+                        <label for="fullName">Full Name *</label>
+                        <input type="text" id="fullName" class="form-control" required
+                               placeholder="e.g., Keerthi Sharma">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">College Email Address *</label>
+                        <input type="email" id="email" class="form-control" required
+                               placeholder="e.g., keerthi@college.edu">
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="regNumber">Registration / Roll No.</label>
+                            <input type="text" id="regNumber" class="form-control"
+                                   placeholder="e.g., 21CS104">
+                        </div>
+                        <div class="form-group">
+                            <label for="department">Department</label>
+                            <input type="text" id="department" class="form-control"
+                                   placeholder="e.g., CSE">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="password">Password *</label>
+                            <input type="password" id="password" class="form-control" required minlength="6"
+                                   placeholder="Min. 6 characters">
+                        </div>
+                        <div class="form-group">
+                            <label for="confirmPassword">Confirm Password *</label>
+                            <input type="password" id="confirmPassword" class="form-control" required minlength="6"
+                                   placeholder="Repeat password">
+                        </div>
+                    </div>
+
+                    <button type="submit" id="register-submit-btn" class="btn btn-primary" style="width: 100%;">
+                        Create Student Account
+                    </button>
+                </form>
+
+                <p style="text-align: center; margin-top: 18px; font-size: 0.92rem; color: var(--text-secondary);">
+                    Already registered? <a href="login.html">Sign in here</a>
+                </p>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">CanteenEase &bull; College Canteen Pre-order System</div>
+    </footer>
+
+    <script src="assets/js/common.js"></script>
+    <script src="assets/js/auth.js"></script>
+</body>
+</html>

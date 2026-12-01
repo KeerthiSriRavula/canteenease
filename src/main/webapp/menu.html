@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Menu | CanteenEase</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+    <div id="navbar-mount"></div>
+
+    <main class="container">
+        <div class="section-header">
+            <div>
+                <h1 class="section-title">Today's Canteen Menu</h1>
+                <p class="section-subtitle">Showing currently available food items and live counter prices.</p>
+            </div>
+            <a href="cart.html" class="btn btn-primary">Go to Cart</a>
+        </div>
+
+        <div class="menu-toolbar">
+            <div class="search-box">
+                <input type="text" id="menu-search-input" placeholder="Search food items by name...">
+            </div>
+            <button type="button" id="menu-clear-btn" class="btn btn-secondary btn-sm">Reset Filters</button>
+        </div>
+
+        <div id="menu-category-strip" class="category-strip"></div>
+
+        <div id="menu-grid" class="food-grid">
+            <div class="loading-state" style="grid-column: 1 / -1;">Loading fresh canteen menu...</div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">CanteenEase &bull; College Canteen Pre-order System</div>
+    </footer>
+
+    <script src="assets/js/common.js"></script>
+    <script src="assets/js/menu.js"></script>
+</body>
+</html>

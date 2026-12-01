@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: canteenease
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/categories
+    envVars:
+      - key: PORT
+        value: 8080

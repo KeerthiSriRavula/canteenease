@@ -1,0 +1,9 @@
+.tools/
+target/
+.git/
+*.log
+*.bat
+.idea/
+*.iml
+.vscode/
+src/main/resources/db.local.properties

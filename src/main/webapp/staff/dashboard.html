@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Staff Dashboard | CanteenEase</title>
+    <link rel="stylesheet" href="../assets/css/styles.css">
+    <link rel="stylesheet" href="../assets/css/staff.css">
+</head>
+<body>
+    <div class="staff-shell">
+        <div id="staff-sidebar-mount"></div>
+
+        <main class="staff-main">
+            <div class="staff-topbar">
+                <div>
+                    <h1>Canteen Dashboard & Daily Reports</h1>
+                    <p class="section-subtitle">Live operational summary from MySQL order records.</p>
+                </div>
+                <button type="button" id="refresh-dashboard-btn" class="btn btn-secondary btn-sm">Refresh Data</button>
+            </div>
+
+            <div id="dashboard-stats" class="stats-grid">
+                <div class="loading-state" style="grid-column: 1 / -1;">Loading daily metrics...</div>
+            </div>
+
+            <div class="split-layout" style="margin-bottom: 24px;">
+                <div class="card">
+                    <h2 style="font-size: 1.15rem; margin-bottom: 14px;">Daily Order & Sales Summary</h2>
+                    <div id="daily-summary-breakdown">
+                        <div class="loading-state">Loading summary...</div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h2 style="font-size: 1.15rem; margin-bottom: 14px;">Most Ordered Items Today</h2>
+                    <div id="popular-items-report">
+                        <div class="loading-state">Loading popular items...</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="section-header" style="margin-bottom: 14px;">
+                    <div>
+                        <h2 style="font-size: 1.15rem;">Newly Received Orders (Oldest First)</h2>
+                        <p class="section-subtitle">Start preparing orders in queue order.</p>
+                    </div>
+                    <a href="orders.html" class="btn btn-secondary btn-sm">View All Orders</a>
+                </div>
+                <div id="dashboard-incoming-orders">
+                    <div class="loading-state">Loading incoming orders...</div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <div id="staff-order-modal" class="modal-backdrop">
+        <div class="modal-box">
+            <div class="modal-header">
+                <h2 style="font-size: 1.15rem;">Order Details</h2>
+                <button type="button" id="close-staff-order-modal" class="btn btn-secondary btn-sm">Close</button>
+            </div>
+            <div id="staff-order-modal-body"></div>
+        </div>
+    </div>
+
+    <script src="../assets/js/common.js"></script>
+    <script src="../assets/js/staff.js"></script>
+    <script>document.addEventListener('DOMContentLoaded', StaffApp.initDashboard);</script>
+</body>
+</html>

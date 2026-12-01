@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pickup Queue | CanteenEase Staff</title>
+    <link rel="stylesheet" href="../assets/css/styles.css">
+    <link rel="stylesheet" href="../assets/css/staff.css">
+</head>
+<body>
+    <div class="staff-shell">
+        <div id="staff-sidebar-mount"></div>
+
+        <main class="staff-main">
+            <div class="staff-topbar">
+                <div>
+                    <h1>Live Pickup Queue</h1>
+                    <p class="section-subtitle">Track active tokens from RECEIVED to PREPARING, READY, and COLLECTED.</p>
+                </div>
+                <button type="button" id="refresh-queue-btn" class="btn btn-secondary btn-sm">Refresh Queue</button>
+            </div>
+
+            <div id="pickup-queue-board" class="queue-board">
+                <div class="loading-state" style="grid-column: 1 / -1;">Loading active queue...</div>
+            </div>
+        </main>
+    </div>
+
+    <div id="staff-order-modal" class="modal-backdrop">
+        <div class="modal-box">
+            <div class="modal-header">
+                <h2 style="font-size: 1.15rem;">Order Details</h2>
+                <button type="button" id="close-staff-order-modal" class="btn btn-secondary btn-sm">Close</button>
+            </div>
+            <div id="staff-order-modal-body"></div>
+        </div>
+    </div>
+
+    <script src="../assets/js/common.js"></script>
+    <script src="../assets/js/staff.js"></script>
+    <script>document.addEventListener('DOMContentLoaded', StaffApp.initPickupQueue);</script>
+</body>
+</html>
